@@ -10,7 +10,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
 * [File Structure](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki#file-structure)
 * [Node-Based Editing (AudioNodes)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node%E2%80%90Based-Editing)
   * [FlowEditor & Controls](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node‐Based-Editing#floweditor--controls)
-  * [Header Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#header-component)
+  * [Header Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node‐Based-Editing#header-component)
   * [Custom Nodes](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#custom-nodes)
     * [Audio Input Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audio-input-node)
     * [Audio Record Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audio-record-node)
