@@ -24,7 +24,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
   * [AudioTrack Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#audiotrack-component)
   * [FileInput Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#fileinput-component)
   * [TopNavigation Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#topnavigation-component)
-  * [TrackControls Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#trackcontrols-component)
+  * [TrackControls Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#trackcontrols-component)
   * [Custom Buttons](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#custom-buttons)
     * [AudioControls](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audiocontrols)
     * [ExportButton](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#exportbutton)
