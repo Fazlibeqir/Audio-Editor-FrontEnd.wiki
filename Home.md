@@ -19,7 +19,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
     * [Audio Effect Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audio-effect-node)
     * [Audio Output Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audio-output-node) 
     * [Styling](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#node-styling)
-* [Track-Based Editing (AudioRecorder)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#track-based-editing)
+* [Track-Based Editing (AudioRecorder)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#track-based-editing)
   * [AudioEditor Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audioeditor-component)
   * [AudioTrack Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#audiotrack-component)
   * [FileInput Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/_new#fileinput-component)
