@@ -35,7 +35,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
   * [audioService](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#audioservice)
   * [axiosInstance](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#axiosinstance)
 * [Utilities](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#utilities)
-  * [Audio Effects & Trimming](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/4.-Configuration-&-Setup#appjsx)
+  * [Audio Effects & Trimming](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#audio-effects--trimming)
   * [Audio Utils](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#audio-utils)
   * [FFmpeg Processor](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#ffmpeg-processor)
   * [Time Utils](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/3.-Models,-Services,-Utilities-&-FFmpeg#time-utils)
