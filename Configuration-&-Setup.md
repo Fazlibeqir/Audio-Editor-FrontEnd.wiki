@@ -92,4 +92,89 @@ Contains project metadata, scripts, and dependencies:
   }
 }
 ```
+## Getting Started
+**1. Clone the Repository:**
+```bash
+git clone https://github.com/yourusername/audio-editor-app.git
+cd audio-editor-app
+```
+**2.Install Dependencies:**
+  
+  Ensure that you have [Node.js](https://nodejs.org/) installed, then run:
+```bash
+npm install
+```
+**Run the Development Server:**
+```bash
+npm run dev
+```
+**4.Open in Browser:**
+  
+  Visit http://localhost:3000 (or the port provided by Vite) to see the application in action.
 
+## Dependencies
+Some of the key libraries and tools used in this project include:
+
+* **React & ReactDOM:** For building the UI.
+* **React Flow (@xyflow/react):** For the node-based editor interface.
+* **FFmpeg.wasm (@ffmpeg/ffmpeg):** For in-browser audio processing.
+* **WaveSurfer.js:** For waveform visualization and region selection.
+* **Axios:** For making HTTP requests.
+* **Bootstrap:** For layout and styling.
+* **Vite:** For a fast development build tool.
+* **React Icons / Lucide React:** For iconography in the UI.
+
+Refer to the ```package.json``` for the full list of dependencies.
+
+## Usage
+### Node-Based Editing Mode
+* **Adding Nodes:**
+
+  Use the bottom-center control panel to add nodes such as Input, Record, Merge, Trim, Effect, and Output.
+
+* **Connecting Nodes:**
+
+  Drag connection handles between nodes to establish an audio processing workflow.
+
+* **Processing the Workflow:**
+
+  Click the "Process Audio" button to trigger FFmpeg processing based on the configured nodes.
+
+* **Zoom & Navigation:**
+
+  Utilize zoom in/out buttons and the “Fit View” option to navigate the canvas.
+
+### Track-Based Editing Mode
+* **Import or Record:**
+
+  Use the file import feature or the record button to add a track.
+
+* **Visual Editing:**
+
+  Tracks are visualized using WaveSurfer.js, which allows you to define a trim region by dragging/resizing.
+
+* **Apply Effects:**
+
+  Use the dropdown menus in the TopNavigation to apply fade in/out effects.
+
+* **Merge & Export:**
+
+  Merge multiple tracks using the merge functionality and export tracks via the Export button.
+
+
+## Future Enhancements
+* Enhanced Node Configuration:
+
+  Expand node settings with more advanced parameters and validations.
+
+* Real-Time Audio Processing:
+
+  Consider implementing real-time previews while adjusting node parameters.
+
+* Improved UI/UX:
+  
+  Refine styling and user interactions in both editing modes.
+
+* Additional Audio Effects:
+
+  Add more diverse audio effects and transitions to enrich the editing capabilities.
