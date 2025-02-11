@@ -39,7 +39,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
   * [Audio Utils](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Models,-Services,-Utilities-&-FFmpeg#audio-utils)
   * [FFmpeg Processor](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Models,-Services,-Utilities-&-FFmpeg#ffmpeg-processor)
   * [Time Utils](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Models,-Services,-Utilities-&-FFmpeg#time-utils)
-* [Configuration & Setup](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Models,-Services,-Utilities-&-FFmpeg#time-utils)
+* [Configuration & Setup](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Configuration-&-Setup#configuration--setup)
   * [App.jsx](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Configuration-&-Setup#appjsx)
   * [Vercel & Vite Configurations](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Configuration-&-Setup#vercel--vite-configurations)
   * [package.json](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Configuration-&-Setup#packagejson)
