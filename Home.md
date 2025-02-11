@@ -8,7 +8,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
 ## Table of Contents
 * [Project Overview](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki#project-overview)
 * [File Structure](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki#file-structure)
-* [Node-Based Editing (AudioNodes)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node%E2%80%90Based-Editing)
+* [Node-Based Editing (AudioNodes)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/1.-Node%E2%80%90Based-Editing)
   * [FlowEditor & Controls](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node‐Based-Editing#floweditor--controls)
   * [Header Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node‐Based-Editing#header-component)
   * [Custom Nodes](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Node‐Based-Editing#custom-nodes)
@@ -19,7 +19,7 @@ Welcome to the **Audio Editor App**! This project provides two distinct audio ed
     * [Audio Effect Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/blob/main/audio-editor-app/src/components/AudioNodes/CustomNodes/AudioEffectNode.jsx)
     * [Audio Output Node](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/blob/main/audio-editor-app/src/components/AudioNodes/CustomNodes/AudioOutputNode.jsx) 
     * [Styling](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/blob/main/audio-editor-app/src/components/AudioNodes/CustomNodes/ButtonStyle.js)
-* [Track-Based Editing (AudioRecorder)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#track-based-editing)
+* [Track-Based Editing (AudioRecorder)](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/2.-Track%E2%80%90Based-Editing)
   * [AudioEditor Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#audioeditor-component)
   * [AudioTrack Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#audiotrack-component)
   * [FileInput Component](https://github.com/Fazlibeqir/Audio-Editor-FrontEnd/wiki/Track%E2%80%90Based-Editing#fileinput-component)
